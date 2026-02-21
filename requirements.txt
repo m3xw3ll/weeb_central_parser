@@ -1,0 +1,10 @@
+# CBZ Combiner has no external dependencies
+# It uses only Python standard library modules:
+# - argparse
+# - os
+# - sys
+# - zipfile
+# - pathlib
+# - typing
+
+# Minimum Python version: 3.7

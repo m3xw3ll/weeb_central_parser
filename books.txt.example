@@ -1,0 +1,17 @@
+# Example grouping file for CBZ Combiner
+# Each line represents one book and contains a chapter range (start-end)
+#
+# Format: start-end
+# Example: 1-7 means chapters 1 through 7 (inclusive)
+#
+# Lines starting with # are comments and will be ignored
+# Empty lines are also ignored
+
+# Book 1: Chapters 1-7
+1-7
+
+# Book 2: Chapters 8-15
+8-15
+
+# Book 3: Chapters 16-23
+16-23
